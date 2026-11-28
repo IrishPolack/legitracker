@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legislative Tracker | TAMUCR</title>
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--mut:#666;--card:#f6f4f4;--line:#ddd;--acc:#500000;--accfg:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#161212;--fg:#eee;--mut:#a99;--card:#231c1c;--line:#3a2e2e;--acc:#a33;--accfg:#fff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.45 system-ui,sans-serif;padding:16px;max-width:960px;margin-inline:auto}
+h1{font-size:1.4rem;margin:0 0 4px;color:var(--acc)}
+.sub{color:var(--mut);font-size:.85rem;margin-bottom:14px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+input,select,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
+input{flex:1;min-width:180px}
+button.on{background:var(--acc);color:var(--accfg);border-color:var(--acc)}
+.b{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:10px}
+.b.w{border-left:4px solid var(--acc)}
+.top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tag{font-size:.72rem;font-weight:700;padding:2px 7px;border-radius:99px;background:var(--acc);color:var(--accfg)}
+.id{font-weight:700}
+.b a{color:inherit;text-decoration:none}.b a:hover{text-decoration:underline}
+.t{margin:6px 0 4px}.s{color:var(--mut);font-size:.88rem}
+</style>
+</head>
+<body>
+<h1>Texas &amp; Federal Legislative Tracker</h1>
+<div class="sub" id="meta">Loading…</div>
+<div class="bar">
+  <input id="q" type="search" placeholder="Search bill number, title, or action…">
+  <select id="j"><option value="">All</option><option value="TX">Texas</option><option value="US">Federal</option></select>
+  <button id="w">★ Watchlist</button>
+</div>
+<div id="list"></div>
+<script>
+const DATA_URL="data/bills.json", POLL_MS=300000;
+let bills=[], onlyWatch=false;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https:\/\//.test(u)?u:"#";
+
+function render(){
+  const q=$("q").value.toLowerCase(), j=$("j").value;
+  const rows=bills.filter(b=>(!j||b.jur===j)&&(!onlyWatch||b.watch)&&
+    (b.id+" "+b.title+" "+b.status).toLowerCase().includes(q))
+    .sort((a,b)=>(b.watch-a.watch)||String(b.date).localeCompare(a.date));
+  $("list").innerHTML=rows.map(b=>`<div class="b ${b.watch?"w":""}">
+    <div class="top"><span class="tag">${b.jur==="TX"?"TEXAS":"FEDERAL"}</span>
+    <a class="id" href="${esc(safeUrl(b.url))}" target="_blank" rel="noopener">${b.watch?"★ ":""}${esc(b.id)}</a>
+    <span class="s">${esc(b.date)}</span></div>
+    <p class="t">${esc(b.title)}</p><div class="s">Latest: ${esc(b.status)}</div></div>`).join("")
+    ||'<p class="s">No matching bills.</p>';
+}
+
+async function load(){
+  try{
+    const r=await fetch(DATA_URL+"?t="+Date.now(),{cache:"no-store"});
+    if(!r.ok)throw new Error(r.status);
+    const d=await r.json();
+    bills=d.bills||[];
+    $("meta").textContent="Last updated "+new Date(d.updated).toLocaleString()+" · refreshes automatically";
+    render();
+  }catch(e){$("meta").textContent="Couldn't load data. Retrying automatically…";}
+}
+["q","j"].forEach(id=>$(id).addEventListener("input",render));
+$("w").onclick=()=>{onlyWatch=!onlyWatch;$("w").classList.toggle("on",onlyWatch);render();};
+load();setInterval(load,POLL_MS);
+</script>
+</body>
+</html>
