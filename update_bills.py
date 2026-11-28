@@ -1,9 +1,9 @@
 """Fetch federal + Texas bills and write data/bills.json.
-Env vars: CONGRESS_API_KEY (api.congress.gov), LEGISCAN_API_KEY (legiscan.com, free tier works)."""
-import os, json, datetime, urllib.request
+Env vars: CONGRESS_API_KEY (api.congress.gov), OPENSTATES_API_KEY (openstates.org, free)."""
+import os, json, time, datetime, urllib.request
 
 CONGRESS_KEY = os.environ["CONGRESS_API_KEY"]
-LEGISCAN_KEY = os.environ["LEGISCAN_API_KEY"]
+OPENSTATES_KEY = os.environ["OPENSTATES_API_KEY"]
 LIMIT = 150
 
 # Bills the chapter wants pinned/highlighted. Spaces are ignored. Edit freely.
@@ -21,8 +21,8 @@ SLUGS = {"HR": "house-bill", "S": "senate-bill", "HJRES": "house-joint-resolutio
          "SRES": "senate-resolution"}
 
 
-def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "tamucr-tracker"})
+def get(url, headers=None):
+    req = urllib.request.Request(url, headers={"User-Agent": "tamucr-tracker", **(headers or {})})
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r)
 
@@ -55,18 +55,20 @@ def federal():
 
 
 def texas():
-    d = get(f"https://api.legiscan.com/?key={LEGISCAN_KEY}&op=getMasterList&state=TX")
-    items = [v for k, v in d.get("masterlist", {}).items() if k != "session"]
-    items.sort(key=lambda b: b.get("last_action_date", ""), reverse=True)
     watch = {key(w) for w in WATCH["TX"]}
     out = []
-    for b in items[:LIMIT]:
-        num = b.get("number", "")
-        out.append({
-            "jur": "TX", "id": num, "title": b.get("title", ""),
-            "status": b.get("last_action", ""), "date": b.get("last_action_date", ""),
-            "url": b.get("url", ""), "watch": key(num) in watch,
-        })
+    for page in range(1, 5):  # 4 pages x 20 = 80 most recently updated bills
+        d = get(f"https://v3.openstates.org/bills?jurisdiction=Texas&sort=updated_desc"
+                f"&per_page=20&page={page}", {"X-API-KEY": OPENSTATES_KEY})
+        for b in d.get("results", []):
+            ident = b.get("identifier", "")
+            out.append({
+                "jur": "TX", "id": ident, "title": b.get("title", ""),
+                "status": b.get("latest_action_description") or "",
+                "date": (b.get("latest_action_date") or "")[:10],
+                "url": b.get("openstates_url", ""), "watch": key(ident) in watch,
+            })
+        time.sleep(3)  # stay well under the free-tier rate limit
     return out
 
 
