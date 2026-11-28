@@ -1,7 +1,7 @@
 name: Update legislative data
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "7 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,7 +13,7 @@ jobs:
       - run: python update_bills.py
         env:
           CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
-          LEGISCAN_API_KEY: ${{ secrets.LEGISCAN_API_KEY }}
+          OPENSTATES_API_KEY: ${{ secrets.OPENSTATES_API_KEY }}
       - run: |
           git config user.name "tracker-bot"
           git config user.email "tracker-bot@users.noreply.github.com"
