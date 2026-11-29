@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-28T21:32:04.093130+00:00",
+ "updated": "2026-11-29T01:56:15.851095+00:00",
  "bills": [
   {
    "jur": "US",
-   "id": "S 4802",
-   "title": "Hurricane Hunter Aircraft Recapitalization Act",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 723.",
-   "date": "2026-11-20",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4802",
+   "id": "HR 8801",
+   "title": "DC ROADS Act",
+   "status": "Placed on the Union Calendar, Calendar No. 779.",
+   "date": "2026-11-17",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8801",
    "watch": false
   },
   {
@@ -21,65 +21,11 @@
   },
   {
    "jur": "US",
-   "id": "HR 5525",
-   "title": "Stop DC CAMERA Act",
-   "status": "Placed on the Union Calendar, Calendar No. 778.",
-   "date": "2026-11-17",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5525",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 9610",
-   "title": "Less Bureaucracy, Better K\u201312 Education Act",
-   "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
-   "date": "2026-07-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9610",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 8210",
-   "title": "A Stronger Workforce for America Act of 2026",
-   "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 14.",
-   "date": "2026-04-21",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8210",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 9605",
-   "title": "Less Bureaucracy, Better Foreign Medical Accreditation Act",
-   "status": "Placed on the Union Calendar, Calendar No. 767.",
-   "date": "2026-11-05",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9605",
-   "watch": false
-  },
-  {
-   "jur": "US",
    "id": "HR 9602",
    "title": "Less Bureaucracy, Better International Foreign Gift Transparency Act",
    "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
    "date": "2026-07-15",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9602",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 9604",
-   "title": "Less Bureaucracy, Better Tribal Education Act",
-   "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 15.",
-   "date": "2026-07-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9604",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 9603",
-   "title": "Less Bureaucracy, Better International Education Oversight Act",
-   "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-   "date": "2026-07-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9603",
    "watch": false
   },
   {
@@ -102,20 +48,20 @@
   },
   {
    "jur": "US",
-   "id": "HR 9606",
-   "title": "Less Bureaucracy, Better Child Care for Student Parents Act",
+   "id": "HR 9611",
+   "title": "Less Bureaucracy, Better Higher Education Act",
    "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
    "date": "2026-07-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9606",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9611",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 9609",
-   "title": "Less Bureaucracy, Better Student Aid Act",
+   "id": "HR 9610",
+   "title": "Less Bureaucracy, Better K\u201312 Education Act",
    "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
    "date": "2026-07-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9609",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9610",
    "watch": false
   },
   {
@@ -129,20 +75,74 @@
   },
   {
    "jur": "US",
-   "id": "HR 9611",
-   "title": "Less Bureaucracy, Better Higher Education Act",
+   "id": "HR 9603",
+   "title": "Less Bureaucracy, Better International Education Oversight Act",
    "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
    "date": "2026-07-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9611",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9603",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 8801",
-   "title": "DC ROADS Act",
-   "status": "Placed on the Union Calendar, Calendar No. 779.",
+   "id": "HR 9604",
+   "title": "Less Bureaucracy, Better Tribal Education Act",
+   "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 15.",
+   "date": "2026-07-15",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9604",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 9609",
+   "title": "Less Bureaucracy, Better Student Aid Act",
+   "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
+   "date": "2026-07-15",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9609",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 9606",
+   "title": "Less Bureaucracy, Better Child Care for Student Parents Act",
+   "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
+   "date": "2026-07-15",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9606",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 9605",
+   "title": "Less Bureaucracy, Better Foreign Medical Accreditation Act",
+   "status": "Placed on the Union Calendar, Calendar No. 767.",
+   "date": "2026-11-05",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9605",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 4802",
+   "title": "Hurricane Hunter Aircraft Recapitalization Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 723.",
+   "date": "2026-11-20",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4802",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 8210",
+   "title": "A Stronger Workforce for America Act of 2026",
+   "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 14.",
+   "date": "2026-04-21",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8210",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 5525",
+   "title": "Stop DC CAMERA Act",
+   "status": "Placed on the Union Calendar, Calendar No. 778.",
    "date": "2026-11-17",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8801",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5525",
    "watch": false
   },
   {
