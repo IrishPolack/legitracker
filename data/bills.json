@@ -1,6 +1,321 @@
 {
- "updated": "2026-11-30T11:22:11.490903+00:00",
+ "updated": "2026-12-01T01:37:01.578069+00:00",
  "bills": [
+  {
+   "jur": "US",
+   "id": "S 3321",
+   "title": "FAIR Leave Act",
+   "status": "Held at the desk.",
+   "date": "2026-11-20",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3321",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 3404",
+   "title": "FAIR Leave Act",
+   "status": "Referred to the Committee on Education and Workforce, and in addition to the Committees on House Administration, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "date": "2025-05-14",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3404",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11052",
+   "title": "To amend the Federal Water Pollution Control Act to establish a Hawaiian Islands Program, and for other purposes.",
+   "status": "Referred to the House Committee on Transportation and Infrastructure.",
+   "date": "2026-11-17",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11052",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5578",
+   "title": "A bill to amend the Federal Water Pollution Control Act to establish the Hawaiian Islands Program, and for other purposes.",
+   "status": "Read twice and referred to the Committee on Environment and Public Works.",
+   "date": "2026-09-29",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5578",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11053",
+   "title": "To amend the Federal Water Pollution Control Act to provide grants to upgrade or convert small-capacity cesspools for households in the State of Hawaii.",
+   "status": "Referred to the House Committee on Transportation and Infrastructure.",
+   "date": "2026-11-17",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11053",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5577",
+   "title": "A bill to amend the Federal Water Pollution Control Act to provide grants to upgrade or convert small-capacity cesspools for households in the State of Hawaii.",
+   "status": "Read twice and referred to the Committee on Environment and Public Works.",
+   "date": "2026-09-29",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5577",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11050",
+   "title": "Support Through Loss Act",
+   "status": "Referred to the Committee on Education and Workforce, and in addition to the Committees on House Administration, Oversight and Government Reform, the Judiciary, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "date": "2026-11-17",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11050",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5735",
+   "title": "Support Through Loss Act",
+   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+   "date": "2026-11-17",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5735",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HRES 1668",
+   "title": "Expressing support for the designation of November 18, 2026, as \"National GIS Day\".",
+   "status": "Referred to the House Committee on Science, Space, and Technology.",
+   "date": "2026-11-18",
+   "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1668",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HRES 890",
+   "title": "Expressing support for the designation of November 19, 2025, as \"National GIS Day\".",
+   "status": "Referred to the House Committee on Science, Space, and Technology.",
+   "date": "2025-11-18",
+   "url": "https://www.congress.gov/bill/119th-congress/house-resolution/890",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11059",
+   "title": "To amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to update the local coordinating entity for the Southern Maryland National Heritage Area.",
+   "status": "Referred to the House Committee on Natural Resources.",
+   "date": "2026-11-18",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11059",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5759",
+   "title": "A bill to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to update the local coordinating entity for the Southern Maryland National Heritage Area.",
+   "status": "Read twice and referred to the Committee on Energy and Natural Resources.",
+   "date": "2026-11-18",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5759",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5723",
+   "title": "No Forced Arbitration for Child Sexual Exploitation and Cyber Injuries Act",
+   "status": "Read twice and referred to the Committee on the Judiciary.",
+   "date": "2026-11-16",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5723",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5721",
+   "title": "IT Acquisition Readiness Act",
+   "status": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+   "date": "2026-11-16",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5721",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11036",
+   "title": "IT Acquisition Readiness Act",
+   "status": "Referred to the House Committee on Oversight and Government Reform.",
+   "date": "2026-11-13",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11036",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11038",
+   "title": "WATCH Russia Act",
+   "status": "Referred to the House Committee on Foreign Affairs.",
+   "date": "2026-11-17",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11038",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 1518",
+   "title": "Strengthening America\u2019s Turning Point Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 479.",
+   "date": "2026-07-23",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1518",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 1550",
+   "title": "Strengthening America\u2019s Turning Point Act",
+   "status": "Became Public Law No: 119-147.",
+   "date": "2026-11-23",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1550",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 4445",
+   "title": "Veterans Protection from Fraud Act of 2026",
+   "status": "Held at the desk.",
+   "date": "2026-11-20",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4445",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 10158",
+   "title": "Automotive National and Economic Security Act of 2026",
+   "status": "Ordered to be Reported by the Yeas and Nays: 33 - 0.",
+   "date": "2026-09-16",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/10158",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 10190",
+   "title": "Pennington County Land Conveyance Act",
+   "status": "Referred to the House Committee on Natural Resources.",
+   "date": "2026-08-31",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/10190",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5359",
+   "title": "Pennington County Land Conveyance Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 711.",
+   "date": "2026-11-12",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5359",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 8735",
+   "title": "American Sovereignty and Monterey Historic Military Site Study Act",
+   "status": "Ordered to be Reported (Amended) by Unanimous Consent.",
+   "date": "2026-11-18",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8735",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 8276",
+   "title": "Quindaro Townsite National Historic Landmark Act",
+   "status": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.",
+   "date": "2026-11-18",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8276",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 4870",
+   "title": "Earth MRI Reauthorization Act of 2026",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 709.",
+   "date": "2026-11-12",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4870",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 2329",
+   "title": "Uzbekistan Normalized Trade Act",
+   "status": "Referred to the House Committee on Ways and Means.",
+   "date": "2025-03-25",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2329",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 5917",
+   "title": "To authorize the extension of nondiscriminatory treatment (normal trade relations treatment) to products of certain countries.",
+   "status": "Referred to the House Committee on Ways and Means.",
+   "date": "2025-11-04",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5917",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 3103",
+   "title": "A bill to authorize the extension of nondiscriminatory treatment (normal trade relations treatment) to products of certain countries.",
+   "status": "Read twice and referred to the Committee on Finance.",
+   "date": "2025-11-04",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3103",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 1024",
+   "title": "US-Kazakhstan Trade Modernization Act",
+   "status": "Referred to the House Committee on Ways and Means.",
+   "date": "2025-02-05",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1024",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 3285",
+   "title": "Student Loan Marriage Penalty Elimination Act of 2025",
+   "status": "Referred to the House Committee on Ways and Means.",
+   "date": "2025-05-08",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3285",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 921",
+   "title": "Tyler\u2019s Law",
+   "status": "Held at the desk.",
+   "date": "2026-03-24",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/921",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 2629",
+   "title": "Taxpayer Notification and Privacy Act of 2025",
+   "status": "Read twice and referred to the Committee on Finance. (text: CR S5000)",
+   "date": "2025-07-31",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2629",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 4464",
+   "title": "Preventive Health Savings Act",
+   "status": "Received in the Senate and Read twice and referred to the Committee on the Budget.",
+   "date": "2026-11-19",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4464",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 4128",
+   "title": "CIRCUIT Act",
+   "status": "Referred to the House Committee on Ways and Means.",
+   "date": "2025-06-25",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4128",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 2224",
+   "title": "Tar Sands Tax Loophole Elimination Act",
+   "status": "Referred to the House Committee on Ways and Means.",
+   "date": "2025-03-18",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2224",
+   "watch": false
+  },
   {
    "jur": "US",
    "id": "HR 8801",
@@ -8,24 +323,6 @@
    "status": "Placed on the Union Calendar, Calendar No. 779.",
    "date": "2026-11-17",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8801",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 9608",
-   "title": "Less Bureaucracy, Better Family Engagement Act",
-   "status": "Placed on the Union Calendar, Calendar No. 775.",
-   "date": "2026-11-17",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9608",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 9602",
-   "title": "Less Bureaucracy, Better International Foreign Gift Transparency Act",
-   "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-   "date": "2026-07-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9602",
    "watch": false
   },
   {
@@ -39,11 +336,11 @@
   },
   {
    "jur": "US",
-   "id": "HR 7147",
-   "title": "Homeland Security and Further Additional Continuing Appropriations Act, 2026.",
-   "status": "Became Public Law No: 119-86.",
-   "date": "2026-04-30",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7147",
+   "id": "HR 9609",
+   "title": "Less Bureaucracy, Better Student Aid Act",
+   "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
+   "date": "2026-07-15",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9609",
    "watch": false
   },
   {
@@ -75,29 +372,11 @@
   },
   {
    "jur": "US",
-   "id": "HR 9603",
-   "title": "Less Bureaucracy, Better International Education Oversight Act",
-   "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-   "date": "2026-07-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9603",
-   "watch": false
-  },
-  {
-   "jur": "US",
    "id": "HR 9604",
    "title": "Less Bureaucracy, Better Tribal Education Act",
    "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 15.",
    "date": "2026-07-15",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9604",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 9609",
-   "title": "Less Bureaucracy, Better Student Aid Act",
-   "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
-   "date": "2026-07-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9609",
    "watch": false
   },
   {
@@ -111,6 +390,33 @@
   },
   {
    "jur": "US",
+   "id": "HR 7147",
+   "title": "Homeland Security and Further Additional Continuing Appropriations Act, 2026.",
+   "status": "Became Public Law No: 119-86.",
+   "date": "2026-04-30",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7147",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 9603",
+   "title": "Less Bureaucracy, Better International Education Oversight Act",
+   "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
+   "date": "2026-07-15",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9603",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 9608",
+   "title": "Less Bureaucracy, Better Family Engagement Act",
+   "status": "Placed on the Union Calendar, Calendar No. 775.",
+   "date": "2026-11-17",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9608",
+   "watch": false
+  },
+  {
+   "jur": "US",
    "id": "HR 9605",
    "title": "Less Bureaucracy, Better Foreign Medical Accreditation Act",
    "status": "Placed on the Union Calendar, Calendar No. 767.",
@@ -120,11 +426,11 @@
   },
   {
    "jur": "US",
-   "id": "S 4802",
-   "title": "Hurricane Hunter Aircraft Recapitalization Act",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 723.",
-   "date": "2026-11-20",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4802",
+   "id": "HR 9602",
+   "title": "Less Bureaucracy, Better International Foreign Gift Transparency Act",
+   "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
+   "date": "2026-07-15",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9602",
    "watch": false
   },
   {
@@ -134,6 +440,15 @@
    "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 14.",
    "date": "2026-04-21",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8210",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 4802",
+   "title": "Hurricane Hunter Aircraft Recapitalization Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 723.",
+   "date": "2026-11-20",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4802",
    "watch": false
   },
   {
@@ -165,15 +480,6 @@
   },
   {
    "jur": "US",
-   "id": "HR 5434",
-   "title": "988 LGBTQ+ Youth Access Act of 2025",
-   "status": "Referred to the House Committee on Energy and Commerce.",
-   "date": "2025-09-17",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5434",
-   "watch": false
-  },
-  {
-   "jur": "US",
    "id": "HR 4173",
    "title": "Preventing Pretrial Gun Purchases Act",
    "status": "Referred to the House Committee on the Judiciary.",
@@ -183,11 +489,11 @@
   },
   {
    "jur": "US",
-   "id": "HR 9943",
-   "title": "Businessowner Immigration Rights and Responsibilities Information Act of 2026",
-   "status": "Referred to the House Committee on Small Business.",
-   "date": "2026-07-23",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9943",
+   "id": "HR 5434",
+   "title": "988 LGBTQ+ Youth Access Act of 2025",
+   "status": "Referred to the House Committee on Energy and Commerce.",
+   "date": "2025-09-17",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5434",
    "watch": false
   },
   {
@@ -201,11 +507,11 @@
   },
   {
    "jur": "US",
-   "id": "HR 11038",
-   "title": "WATCH Russia Act",
-   "status": "Referred to the House Committee on Foreign Affairs.",
-   "date": "2026-11-17",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11038",
+   "id": "HR 9943",
+   "title": "Businessowner Immigration Rights and Responsibilities Information Act of 2026",
+   "status": "Referred to the House Committee on Small Business.",
+   "date": "2026-07-23",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9943",
    "watch": false
   },
   {
@@ -215,6 +521,15 @@
    "status": "Referred to the House Committee on the Judiciary.",
    "date": "2026-06-18",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9350",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11123",
+   "title": "Enhancing Oversight to End Discrimination in Policing Act",
+   "status": "Referred to the House Committee on the Judiciary.",
+   "date": "2026-11-19",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11123",
    "watch": false
   },
   {
@@ -246,15 +561,6 @@
   },
   {
    "jur": "US",
-   "id": "HR 11123",
-   "title": "Enhancing Oversight to End Discrimination in Policing Act",
-   "status": "Referred to the House Committee on the Judiciary.",
-   "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11123",
-   "watch": false
-  },
-  {
-   "jur": "US",
    "id": "HR 11125",
    "title": "Transboundary Groundwater Research and Mapping Act",
    "status": "Referred to the House Committee on Natural Resources.",
@@ -273,20 +579,20 @@
   },
   {
    "jur": "US",
-   "id": "HR 10076",
-   "title": "Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
-   "status": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, Oversight and Government Reform, Financial Services, Ways and Means, Rules, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-   "date": "2026-08-10",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/10076",
-   "watch": false
-  },
-  {
-   "jur": "US",
    "id": "HR 6856",
    "title": "Peace Through Strength Against Russia Act of 2025",
    "status": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, Financial Services, Ways and Means, Oversight and Government Reform, Energy and Commerce, and Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
    "date": "2025-12-18",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6856",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 10076",
+   "title": "Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+   "status": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, Oversight and Government Reform, Financial Services, Ways and Means, Rules, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "date": "2026-08-10",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/10076",
    "watch": false
   },
   {
@@ -345,15 +651,6 @@
   },
   {
    "jur": "US",
-   "id": "HR 3017",
-   "title": "Measuring State Healthcare Freedom Act",
-   "status": "Referred to the House Committee on Energy and Commerce.",
-   "date": "2025-04-24",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3017",
-   "watch": false
-  },
-  {
-   "jur": "US",
    "id": "HR 10177",
    "title": "Competition in State Healthcare Markets Act",
    "status": "Referred to the House Committee on Energy and Commerce.",
@@ -363,11 +660,11 @@
   },
   {
    "jur": "US",
-   "id": "HR 10406",
-   "title": "Jimmy Lai Hong Kong Political Prisoner Accountability Act of 2026",
-   "status": "Referred to the Committee on the Judiciary, and in addition to the Committees on Foreign Affairs, Financial Services, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-   "date": "2026-09-16",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/10406",
+   "id": "HR 3017",
+   "title": "Measuring State Healthcare Freedom Act",
+   "status": "Referred to the House Committee on Energy and Commerce.",
+   "date": "2025-04-24",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3017",
    "watch": false
   },
   {
@@ -377,6 +674,15 @@
    "status": "Read twice and referred to the Committee on Foreign Relations.",
    "date": "2026-09-16",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5404",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 10406",
+   "title": "Jimmy Lai Hong Kong Political Prisoner Accountability Act of 2026",
+   "status": "Referred to the Committee on the Judiciary, and in addition to the Committees on Foreign Affairs, Financial Services, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "date": "2026-09-16",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/10406",
    "watch": false
   },
   {
@@ -417,15 +723,6 @@
   },
   {
    "jur": "US",
-   "id": "S 5774",
-   "title": "Providing Real Opportunities for Growth to Rising Entrepreneurs for Sustained Success (PROGRESS) Act",
-   "status": "Read twice and referred to the Committee on Finance.",
-   "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5774",
-   "watch": false
-  },
-  {
-   "jur": "US",
    "id": "S 5765",
    "title": "Stop Scaring Seniors Act",
    "status": "Read twice and referred to the Committee on Finance.",
@@ -440,6 +737,15 @@
    "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
    "date": "2026-11-19",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5777",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5774",
+   "title": "Providing Real Opportunities for Growth to Rising Entrepreneurs for Sustained Success (PROGRESS) Act",
+   "status": "Read twice and referred to the Committee on Finance.",
+   "date": "2026-11-19",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5774",
    "watch": false
   },
   {
@@ -471,33 +777,6 @@
   },
   {
    "jur": "US",
-   "id": "HR 11108",
-   "title": "Gun Theft Prevention Act",
-   "status": "Referred to the Committee on the Judiciary, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-   "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11108",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 11104",
-   "title": "Prohibiting Detention of Youth Status Offenders Act of 2026",
-   "status": "Referred to the House Committee on Education and Workforce.",
-   "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11104",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 11109",
-   "title": "COUNT Act of 2026",
-   "status": "Referred to the House Committee on Education and Workforce.",
-   "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11109",
-   "watch": false
-  },
-  {
-   "jur": "US",
    "id": "HR 11107",
    "title": "Investing in American Innovation Act",
    "status": "Referred to the House Committee on Ways and Means.",
@@ -507,20 +786,11 @@
   },
   {
    "jur": "US",
-   "id": "HR 11112",
-   "title": "PROTOCOL Act",
-   "status": "Referred to the House Committee on Energy and Commerce.",
+   "id": "HR 11108",
+   "title": "Gun Theft Prevention Act",
+   "status": "Referred to the Committee on the Judiciary, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
    "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11112",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 11111",
-   "title": "MUSTER Act",
-   "status": "Referred to the House Committee on Armed Services.",
-   "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11111",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11108",
    "watch": false
   },
   {
@@ -534,20 +804,29 @@
   },
   {
    "jur": "US",
-   "id": "HR 11085",
-   "title": "Eritrea PILLAR Act",
-   "status": "Referred to the House Committee on Ways and Means.",
-   "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11085",
-   "watch": false
-  },
-  {
-   "jur": "US",
    "id": "HR 11102",
    "title": "Increasing Transparency and Accountability in Federal Spending Act",
    "status": "Referred to the House Committee on Oversight and Government Reform.",
    "date": "2026-11-19",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11102",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11109",
+   "title": "COUNT Act of 2026",
+   "status": "Referred to the House Committee on Education and Workforce.",
+   "date": "2026-11-19",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11109",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11111",
+   "title": "MUSTER Act",
+   "status": "Referred to the House Committee on Armed Services.",
+   "date": "2026-11-19",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11111",
    "watch": false
   },
   {
@@ -561,11 +840,11 @@
   },
   {
    "jur": "US",
-   "id": "HR 11115",
-   "title": "Fuel Freedom Act of 2026",
+   "id": "HR 11112",
+   "title": "PROTOCOL Act",
    "status": "Referred to the House Committee on Energy and Commerce.",
    "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11115",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11112",
    "watch": false
   },
   {
@@ -579,38 +858,38 @@
   },
   {
    "jur": "US",
+   "id": "HR 11115",
+   "title": "Fuel Freedom Act of 2026",
+   "status": "Referred to the House Committee on Energy and Commerce.",
+   "date": "2026-11-19",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11115",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11104",
+   "title": "Prohibiting Detention of Youth Status Offenders Act of 2026",
+   "status": "Referred to the House Committee on Education and Workforce.",
+   "date": "2026-11-19",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11104",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11085",
+   "title": "Eritrea PILLAR Act",
+   "status": "Referred to the House Committee on Ways and Means.",
+   "date": "2026-11-19",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11085",
+   "watch": false
+  },
+  {
+   "jur": "US",
    "id": "HR 11119",
    "title": "Freight Rail Cybersecurity Enhancement Act",
    "status": "Referred to the House Committee on Homeland Security.",
    "date": "2026-11-19",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11119",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 11120",
-   "title": "Protect Our Neighbors Act",
-   "status": "Referred to the House Committee on the Judiciary.",
-   "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11120",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 11116",
-   "title": "Improving Mental Health Access from the Emergency Department Act of 2026",
-   "status": "Referred to the House Committee on Energy and Commerce.",
-   "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11116",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 11117",
-   "title": "Mental Health Justice Act of 2026",
-   "status": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-   "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11117",
    "watch": false
   },
   {
@@ -624,15 +903,6 @@
   },
   {
    "jur": "US",
-   "id": "HR 11110",
-   "title": "SERVICE Act",
-   "status": "Referred to the House Committee on Armed Services.",
-   "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11110",
-   "watch": false
-  },
-  {
-   "jur": "US",
    "id": "HR 11118",
    "title": "Right-of-Way Infrastructure Development Act",
    "status": "Referred to the House Committee on Transportation and Infrastructure.",
@@ -642,20 +912,56 @@
   },
   {
    "jur": "US",
-   "id": "HR 11148",
-   "title": "Ensuring Work Opportunities in Correctional Facilities Act of 2026",
-   "status": "Referred to the House Committee on the Judiciary.",
-   "date": "2026-11-24",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11148",
-   "watch": false
-  },
-  {
-   "jur": "US",
    "id": "HR 11132",
    "title": "Just Punishment for Murder Act of 2026",
    "status": "Referred to the House Committee on the Judiciary.",
    "date": "2026-11-20",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11132",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11116",
+   "title": "Improving Mental Health Access from the Emergency Department Act of 2026",
+   "status": "Referred to the House Committee on Energy and Commerce.",
+   "date": "2026-11-19",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11116",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11120",
+   "title": "Protect Our Neighbors Act",
+   "status": "Referred to the House Committee on the Judiciary.",
+   "date": "2026-11-19",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11120",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11110",
+   "title": "SERVICE Act",
+   "status": "Referred to the House Committee on Armed Services.",
+   "date": "2026-11-19",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11110",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11117",
+   "title": "Mental Health Justice Act of 2026",
+   "status": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "date": "2026-11-19",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11117",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11148",
+   "title": "Ensuring Work Opportunities in Correctional Facilities Act of 2026",
+   "status": "Referred to the House Committee on the Judiciary.",
+   "date": "2026-11-24",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11148",
    "watch": false
   },
   {
@@ -678,20 +984,20 @@
   },
   {
    "jur": "US",
-   "id": "S 1525",
-   "title": "Common Cents Act",
-   "status": "Held at the desk.",
-   "date": "2026-08-10",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1525",
-   "watch": false
-  },
-  {
-   "jur": "US",
    "id": "HR 10167",
    "title": "Common Cents Act",
    "status": "Became Public Law No: 119-143.",
    "date": "2026-11-20",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10167",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 1525",
+   "title": "Common Cents Act",
+   "status": "Held at the desk.",
+   "date": "2026-08-10",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1525",
    "watch": false
   },
   {
@@ -822,20 +1128,20 @@
   },
   {
    "jur": "US",
-   "id": "HR 8594",
-   "title": "Congressional Gold Medal For Inspiring Great Heroism and Tenacity (FIGHT) Act",
-   "status": "Referred to the House Committee on Financial Services.",
-   "date": "2026-04-30",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8594",
-   "watch": false
-  },
-  {
-   "jur": "US",
    "id": "S 2378",
    "title": "SAFEGUARDS Act of 2026",
    "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 690.",
    "date": "2026-11-09",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2378",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 8594",
+   "title": "Congressional Gold Medal For Inspiring Great Heroism and Tenacity (FIGHT) Act",
+   "status": "Referred to the House Committee on Financial Services.",
+   "date": "2026-04-30",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8594",
    "watch": false
   },
   {
@@ -1046,309 +1352,165 @@
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 2252",
-   "title": "North Dakota Trust Lands Completion Act of 2026",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
-   "date": "2026-05-20",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2252",
+   "jur": "TX",
+   "id": "HB 1292",
+   "title": "Relating to the sale of fireworks for the Fourth of July holiday.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "url": "https://openstates.org/tx/bills/90R/HB1292/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 2243",
-   "title": "LEOSA Reform Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
-   "date": "2025-05-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2243",
+   "jur": "TX",
+   "id": "HB 1302",
+   "title": "Relating to emergency response management training for certain administrators and security personnel at public schools.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "url": "https://openstates.org/tx/bills/90R/HB1302/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 2240",
-   "title": "Improving Law Enforcement Officer Safety and Wellness Through Data Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
-   "date": "2025-05-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2240",
+   "jur": "TX",
+   "id": "HB 1306",
+   "title": "Relating to the admissibility in a criminal proceeding of certain recorded forensic interviews of a child or a person with a disability.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "url": "https://openstates.org/tx/bills/90R/HB1306/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 2215",
-   "title": "Salem Maritime National Historical Park Redesignation and Boundary Study Act",
-   "status": "Became Public Law No: 119-25.",
-   "date": "2025-07-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2215",
+   "jur": "TX",
+   "id": "HB 1293",
+   "title": "Relating to the date of Free College Application Week.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "url": "https://openstates.org/tx/bills/90R/HB1293/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 2184",
-   "title": "Firearm Due Process Protection Act of 2025",
-   "status": "Placed on the Union Calendar, Calendar No. 290.",
-   "date": "2025-10-03",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2184",
+   "jur": "TX",
+   "id": "HB 1300",
+   "title": "Relating to the adjustment of the average daily attendance of a school district due to unsafe conditions.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "url": "https://openstates.org/tx/bills/90R/HB1300/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 2159",
-   "title": "Count the Crimes to Cut Act",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 370.",
-   "date": "2026-04-14",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2159",
+   "jur": "TX",
+   "id": "HB 1291",
+   "title": "Relating to the use of preferential voting in certain elections.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "url": "https://openstates.org/tx/bills/90R/HB1291/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 2060",
-   "title": "Traveler\u2019s Gun Rights Act",
-   "status": "Referred to the House Committee on the Judiciary.",
-   "date": "2025-03-11",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2060",
+   "jur": "TX",
+   "id": "HB 1290",
+   "title": "Relating to definitions for county game room regulation and gambling criminal offense purposes.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "url": "https://openstates.org/tx/bills/90R/HB1290/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 2145",
-   "title": "Recycling Infrastructure and Accessibility Act of 2025",
-   "status": "Ordered to be Reported by the Yeas and Nays: 48 - 0.",
-   "date": "2026-05-21",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2145",
+   "jur": "TX",
+   "id": "HB 1299",
+   "title": "Relating to training and credentialing requirements for certain emergency management coordinators and officers of this state or a political subdivision of this state who have emergency management responsibilities.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "url": "https://openstates.org/tx/bills/90R/HB1299/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 2096",
-   "title": "Protecting Our Nation\u2019s Capital Emergency Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-   "date": "2025-06-11",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2096",
+   "jur": "TX",
+   "id": "HB 1304",
+   "title": "Relating to voter approval of certain contracts by a school district with a private entity.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "url": "https://openstates.org/tx/bills/90R/HB1304/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 2037",
-   "title": "Open RAN Outreach Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-   "date": "2025-07-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2037",
+   "jur": "TX",
+   "id": "HB 1295",
+   "title": "Relating to the development of a statewide real-time emergency communications platform.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "url": "https://openstates.org/tx/bills/90R/HB1295/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 197",
-   "title": "Lake Winnibigoshish Land Exchange Act of 2025",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 218.",
-   "date": "2025-10-27",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/197",
+   "jur": "TX",
+   "id": "HB 1305",
+   "title": "Relating to designating March as Endometriosis Awareness Month.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "url": "https://openstates.org/tx/bills/90R/HB1305/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 1949",
-   "title": "Unlocking our Domestic LNG Potential Act of 2025",
-   "status": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 286.",
-   "date": "2025-12-08",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1949",
+   "jur": "TX",
+   "id": "HB 1297",
+   "title": "Relating to a school security volunteer program for public schools in certain counties.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "url": "https://openstates.org/tx/bills/90R/HB1297/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 1917",
-   "title": "Great Lakes Mass Marking Program Act of 2025",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
-   "date": "2025-07-23",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1917",
+   "jur": "TX",
+   "id": "HB 1298",
+   "title": "Relating to first responder broadband network services used by first responders during natural disasters and other emergencies.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "url": "https://openstates.org/tx/bills/90R/HB1298/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 1865",
-   "title": "Mining Waste, Fraud, and Abuse Prevention Act of 2025",
-   "status": "Referred to the House Committee on Natural Resources.",
-   "date": "2025-03-05",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1865",
+   "jur": "TX",
+   "id": "HB 1294",
+   "title": "Relating to mandating the consideration of conservation easements when approving the routes of certain programs or projects.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "url": "https://openstates.org/tx/bills/90R/HB1294/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 1856",
-   "title": "CASE LOAD Act of 2025",
-   "status": "Referred to the House Committee on the Judiciary.",
-   "date": "2025-03-05",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1856",
+   "jur": "TX",
+   "id": "HB 1296",
+   "title": "Relating to the authority of certain municipalities to use municipal hotel occupancy tax revenue and other tax revenue for qualified projects.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "url": "https://openstates.org/tx/bills/90R/HB1296/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 1836",
-   "title": "GRANTED Act of 2025",
-   "status": "Referred to the Committee on Transportation and Infrastructure, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-   "date": "2025-03-04",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1836",
+   "jur": "TX",
+   "id": "HB 1303",
+   "title": "Relating to the assistance or cooperation of campus police departments, certain local governmental entities, and personnel of places of worship with federal immigration officers at a place of worship.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "url": "https://openstates.org/tx/bills/90R/HB1303/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 1820",
-   "title": "FLASH Act",
-   "status": "Subcommittee Hearings Held",
-   "date": "2025-03-11",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1820",
+   "jur": "TX",
+   "id": "HB 1301",
+   "title": "Relating to mental health first aid training for certain school district volunteers.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "url": "https://openstates.org/tx/bills/90R/HB1301/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 182",
-   "title": "Default Prevention Act",
-   "status": "Referred to the House Committee on Ways and Means.",
-   "date": "2025-01-03",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/182",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 181",
-   "title": "To amend the Endangered Species Act of 1973 to provide that artificially propagated animals shall be treated the same under that Act as naturally propagated animals, and for other purposes.",
-   "status": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 21 - 17.",
-   "date": "2026-09-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/181",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1808",
-   "title": "Keep America\u2019s Waterfronts Working Act of 2025",
-   "status": "Referred to the House Committee on Natural Resources.",
-   "date": "2025-03-03",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1808",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 178",
-   "title": "To require the Secretary of Agriculture to carry out activities to suppress wildfires, and for other purposes.",
-   "status": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-429, Part I.",
-   "date": "2026-01-08",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/178",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1771",
-   "title": "Improper Payments Transparency Act",
-   "status": "Referred to the House Committee on the Budget.",
-   "date": "2025-03-03",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1771",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1762",
-   "title": "Forest Service Accountability Act",
-   "status": "Referred to the Subcommittee on Forestry and Horticulture.",
-   "date": "2025-03-28",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1762",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1751",
-   "title": "Stop Electronic Stalking Act of 2025",
-   "status": "Referred to the House Committee on the Judiciary.",
-   "date": "2025-02-27",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1751",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1738",
-   "title": "To designate the area of Sumner Row between 16th Street Northwest and L Street Northwest in Washington, District of Columbia, as \"Alexei Navalny Way\".",
-   "status": "Referred to the House Committee on Oversight and Government Reform.",
-   "date": "2025-02-27",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1738",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1731",
-   "title": "Standard FEES Act",
-   "status": "Reported by the Committee on Energy and Commerce. H. Rept. 119-488, Part I.",
-   "date": "2026-02-04",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1731",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1727",
-   "title": "Rocky Mountain Judgeship Act",
-   "status": "Referred to the House Committee on the Judiciary.",
-   "date": "2025-02-27",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1727",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 172",
-   "title": "Defund Heroin Injection Centers Act of 2025",
-   "status": "Referred to the House Committee on Oversight and Government Reform.",
-   "date": "2025-01-03",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/172",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 184",
-   "title": "Action Versus No Action Act",
-   "status": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 21 - 17.",
-   "date": "2026-09-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/184",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1841",
-   "title": "Peace on the Korean Peninsula Act",
-   "status": "Referred to the House Committee on Foreign Affairs.",
-   "date": "2025-03-04",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1841",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1850",
-   "title": "CRUDE Act",
-   "status": "Referred to the House Committee on Foreign Affairs.",
-   "date": "2025-03-05",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1850",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1838",
-   "title": "Broadband Internet for Small Ports Act",
-   "status": "Referred to the Subcommittee on Commodity Markets, Digital Assets, and Rural Development.",
-   "date": "2025-03-28",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1838",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 183",
-   "title": "Law Enforcement Officer and Firefighter Recreation Pass Act",
-   "status": "Committee on Energy and Natural Resources Subcommittee on National Parks. Hearings held.",
-   "date": "2026-07-21",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/183",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1829",
-   "title": "Apache County and Navajo County Conveyance Act of 2026",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 493.",
-   "date": "2026-07-23",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1829",
+   "jur": "TX",
+   "id": "HJR 80",
+   "title": "Proposing a constitutional amendment to allow a member of the legislature to be employed as a teacher or first responder by a governmental entity while holding legislative office.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "url": "https://openstates.org/tx/bills/90R/HJR80/",
    "watch": false
   },
   {
@@ -1907,168 +2069,6 @@
    "status": "Filed",
    "date": "2026-11-20",
    "url": "https://openstates.org/tx/bills/90R/SB462/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1045",
-   "title": "Relating to requiring parental controls and filters for certain obscene material on the electronic devices of minors; providing civil penalties and civil actions; creating a criminal offense.",
-   "status": "Filed",
-   "date": "2026-11-10",
-   "url": "https://openstates.org/tx/bills/90R/HB1045/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1267",
-   "title": "Relating to the exemption from seizure of certain funds held in a deposit account of an individual to satisfy a judgment on a consumer debt and to the protection of the proceeds of current wages.",
-   "status": "Filed",
-   "date": "2026-11-20",
-   "url": "https://openstates.org/tx/bills/90R/HB1267/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1266",
-   "title": "Relating to a manufacturer's disclosure of ingredients and toxic metals in lipstick and lip gloss.",
-   "status": "Filed",
-   "date": "2026-11-20",
-   "url": "https://openstates.org/tx/bills/90R/HB1266/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "SB 319",
-   "title": "Relating to the maintenance of criminal history record information for group home applicants and employees; creating a criminal offense.",
-   "status": "Filed",
-   "date": "2026-11-10",
-   "url": "https://openstates.org/tx/bills/90R/SB319/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 983",
-   "title": "Relating to information regarding the procedures and available resources for the sealing of juvenile records.",
-   "status": "Filed",
-   "date": "2026-11-09",
-   "url": "https://openstates.org/tx/bills/90R/HB983/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 907",
-   "title": "Relating to open meetings and public information training for certain public officials and attorneys regarding the open meetings and public information laws.",
-   "status": "Filed",
-   "date": "2026-11-09",
-   "url": "https://openstates.org/tx/bills/90R/HB907/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1273",
-   "title": "Relating to the siting, construction, permitting, and operation of certain data centers; requiring local option elections; imposing a temporary moratorium; establishing an annual payments to county residents; repealing certain tax exemptions; providing civil penalties.",
-   "status": "Filed",
-   "date": "2026-11-20",
-   "url": "https://openstates.org/tx/bills/90R/HB1273/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 799",
-   "title": "Relating to the designation of polling place locations on the campuses of general academic teaching institutions.",
-   "status": "Filed",
-   "date": "2026-11-09",
-   "url": "https://openstates.org/tx/bills/90R/HB799/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1265",
-   "title": "Relating to repealing the education savings account program.",
-   "status": "Filed",
-   "date": "2026-11-20",
-   "url": "https://openstates.org/tx/bills/90R/HB1265/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "SB 471",
-   "title": "Relating to measures to assist students enrolled at public institutions of higher education who are homeless or who are or were in foster care.",
-   "status": "Filed",
-   "date": "2026-11-20",
-   "url": "https://openstates.org/tx/bills/90R/SB471/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1253",
-   "title": "Relating to the definition of border crime for purposes of the prosecution of border crime grant program.",
-   "status": "Filed",
-   "date": "2026-11-19",
-   "url": "https://openstates.org/tx/bills/90R/HB1253/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1268",
-   "title": "Relating to a suit for dissolution of a marriage and associated suit affecting the parent-child relationship when a party is pregnant.",
-   "status": "Filed",
-   "date": "2026-11-20",
-   "url": "https://openstates.org/tx/bills/90R/HB1268/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1130",
-   "title": "Relating to a one-time credit against the ad valorem taxes imposed by a taxing unit on the first property that a person purchases and qualifies as the person's residence homestead and to the effect of the credit on the determination of the taxable value of a school district.",
-   "status": "Filed",
-   "date": "2026-11-12",
-   "url": "https://openstates.org/tx/bills/90R/HB1130/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1270",
-   "title": "Relating to the I-14 Advisory Committee.",
-   "status": "Filed",
-   "date": "2026-11-20",
-   "url": "https://openstates.org/tx/bills/90R/HB1270/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 820",
-   "title": "Relating to the repeal of the Texas Quantum Initiative.",
-   "status": "Filed",
-   "date": "2026-11-09",
-   "url": "https://openstates.org/tx/bills/90R/HB820/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1149",
-   "title": "Relating to the establishment of the Texas airport investment partnership program.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "url": "https://openstates.org/tx/bills/90R/HB1149/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "SB 472",
-   "title": "Relating to authorizing school districts to provide funding using money received under the Foundation School Program to community-based organizations for purposes of reimbursing private employers for paid internships provided to certain students in career and technology education programs in the district.",
-   "status": "Filed",
-   "date": "2026-11-20",
-   "url": "https://openstates.org/tx/bills/90R/SB472/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 980",
-   "title": "Relating to the exchange of certain information between the Department of Family and Protective Services or certain foster care services contractors and a state or local juvenile justice agency.",
-   "status": "Filed",
-   "date": "2026-11-09",
-   "url": "https://openstates.org/tx/bills/90R/HB980/",
    "watch": false
   }
  ]
